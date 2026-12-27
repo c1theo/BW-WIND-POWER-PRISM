@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "BW-WIND-POWER-PRISM: Air-Density-Corrected IEC Aerodynamic Physics, Multi-Scale WindPhysicsFiLMNet Ensembling, and Locally-Adaptive Split-Conformal Grid-Balancing Reserve Bounds"
+message: "If you use BW-WIND-POWER-PRISM, please cite this software and preprint."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+date-released: "2026-12-27"
+repository-code: "https://github.com/c1theo/BW-WIND-POWER-PRISM"
+url: "https://bespokeworks.ai"
+license: MIT
+keywords:
+  - wind-power-forecasting
+  - offshore-wind
+  - conformal-prediction
+  - spinning-reserve
+  - physics-informed-ml
+  - nasa-power
